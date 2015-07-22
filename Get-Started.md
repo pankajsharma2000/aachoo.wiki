@@ -2,5 +2,5 @@
 1. Ionic
 2. git
 
-# Sets to setup project on your local environment: 
+# Steps to setup local development environment: 
 1. 
